@@ -16,13 +16,13 @@ a { color: inherit; }
 .page {
   width: min(682px, calc(100% - 48px));
   margin: 0 auto;
-  padding: 24px 0 80px;
+  padding: 24px 0 120px;
 }
 
 .nav { display: flex; width: 666px; max-width: 100%; margin: 0 auto; align-items: center; justify-content: space-between; }
 .nav-links { display: flex; width: 248px; gap: 32px; font-size: 16px; font-weight: 400; }
 .nav a { text-decoration: none; }
-.nav a:hover, .intro a:hover { opacity: .63; }
+.nav a:hover, .intro a:hover, .updates-list a:hover { opacity: .63; }
 .social-links { display: flex; align-items: center; justify-content: center; width: 96px; height: 31px; gap: 4.481px; }
 .social-links a { position: relative; display: grid; flex: 0 0 32px; width: 32px; height: 32px; place-items: center; }
 .social-links .email-link { flex-basis: 28.331px; width: 28.331px; height: 28.331px; }
@@ -78,6 +78,18 @@ a { color: inherit; }
 .home-project-copy strong { font-weight: 400; }
 .home-project-copy > span { color: #646464; }
 
+.home-updates { width: 652px; max-width: 100%; margin: 129px auto 0; }
+.home-updates h2 { margin: 0 0 24px; font-size: 16px; font-weight: 400; line-height: 19px; }
+.updates-scroll { max-height: 168px; overflow-y: auto; scrollbar-width: thin; scrollbar-color: rgba(0, 0, 0, .15) transparent; }
+.updates-scroll::-webkit-scrollbar { width: 4px; }
+.updates-scroll::-webkit-scrollbar-thumb { border-radius: 2px; background: rgba(0, 0, 0, .15); }
+.updates-list { list-style: none; margin: 0; padding: 0; }
+.updates-list li { display: flex; gap: 20px; padding: 10px 0; font-size: 16px; line-height: 24px; border-bottom: 1px solid rgba(1, 1, 1, .06); }
+.updates-list li:last-child { border-bottom: none; padding-bottom: 0; }
+.updates-list li:first-child { padding-top: 0; }
+.updates-list time { flex: 0 0 76px; color: #646464; font-size: 14px; line-height: 24px; }
+.updates-list a { text-underline-offset: 2px; }
+
 @media (max-width: 520px) {
   .page { width: min(100% - 32px, 682px); padding-top: 18px; }
   .nav { align-items: flex-start; gap: 20px; }
@@ -87,6 +99,8 @@ a { color: inherit; }
   .featured-card { height: auto; min-height: 300px; padding: 10px; }
   .featured-image { height: auto; min-height: 0; margin-top: 12px; aspect-ratio: 658 / 413; }
   .featured-description { margin-top: 20px; }
-  .home-projects { margin-top: 72px; }
+  .home-projects, .home-updates { margin-top: 72px; }
   .home-project-grid { grid-template-columns: 1fr; }
+  .updates-list li { gap: 12px; }
+  .updates-list time { flex-basis: 68px; font-size: 13px; }
 }
